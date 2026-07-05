@@ -1,0 +1,21 @@
+# HarmonyOS / DevEco Studio
+oh_modules/
+node_modules/
+**/build/
+.idea/
+*.iml
+.ets/
+.arkts/
+
+# Hvigor
+.hvigor/
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE specific
+*.swp
+*.swo
+*~
